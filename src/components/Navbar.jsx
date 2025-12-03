@@ -1,14 +1,13 @@
-import React from 'react'
-import {navLinks} from "../constants/index.js";
+import {navLinks} from "../constants";
 
-const Navbar = () => {
+const NavBar = () => {
     return (
         <header>
             <nav>
-                <img src="/logo.svg" alt="App logo" />
+                <img  src="/logo.svg" alt="Apple logo" />
 
                 <ul>
-                    {navLinks.map(({label})=>(
+                    {navLinks.map(({ label }) => (
                         <li key={label}>
                             <a href={label}>{label}</a>
                         </li>
@@ -27,4 +26,4 @@ const Navbar = () => {
         </header>
     )
 }
-export default Navbar
+export default NavBar
